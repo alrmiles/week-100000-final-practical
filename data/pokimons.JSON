@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "name":"John Pokemon",
+    "type": "water",
+    "rarity":"legendary",
+   "value": "150"
+
+
+  },
+  {
+    "id": 2,
+    "name":"Jane Pokemon",
+    "type": "water",
+    "rarity":"common",
+    "value": "2"
+
+
+  },
+  {
+    "id": 3,
+    "name":"Jalen Pokemon",
+    "type": "electric",
+    "rarity":"rare",
+    "value": "15"
+
+
+  },
+  {
+    "id": 4,
+    "name":"Jacob Pokemon",
+    "type": "electric",
+    "rarity":"common",
+    "value": "0.37"
+
+
+  },
+  {
+    "id": 5,
+    "name":"Bill Pokemon",
+    "type": "grass",
+    "rarity":"legendary",
+    "value": "104"
+
+
+  },
+  {
+    "id": 6,
+    "name":"William Pokemon",
+    "type": "grass",
+    "rarity":"rare",
+    "value": "12"
+
+
+  },
+  {
+    "id": 7,
+    "name":"Bill Pokemon",
+    "type": "fire",
+    "rarity":"common",
+    "value": "1"
+  },
+  {
+    "id": 8,
+    "name":"Bracchiasauron",
+    "type": "fire",
+    "rarity":"rare",
+    "value": "15"
+
+
+  }
+
+]
